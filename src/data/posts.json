@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "The Art of Minimalist Design",
+    "description": "Explore how stripping away excess creates powerful, focused user experiences. Minimalism is not about emptiness — it's about intentional clarity and breathing room that guides the eye.",
+    "tags": ["design", "minimalism", "ux"],
+    "author": "Aria Nakamura",
+    "date": "2025-03-12",
+    "readTime": "5 min"
+  },
+  {
+    "id": 2,
+    "title": "JavaScript Promises Demystified",
+    "description": "Async programming can feel overwhelming, but promises are just a contract about future values. This deep dive untangles callbacks, promise chains, and async/await patterns with real-world examples.",
+    "tags": ["javascript", "async", "programming"],
+    "author": "Dev Sharma",
+    "date": "2025-04-01",
+    "readTime": "8 min"
+  },
+  {
+    "id": 3,
+    "title": "Color Theory for Digital Interfaces",
+    "description": "Color is the silent communicator of emotion and hierarchy. Learn how hue, saturation, and contrast interact to create interfaces that feel cohesive, accessible, and intentionally beautiful.",
+    "tags": ["design", "color", "ui"],
+    "author": "Aria Nakamura",
+    "date": "2025-04-18",
+    "readTime": "6 min"
+  },
+  {
+    "id": 4,
+    "title": "Building REST APIs with Node.js",
+    "description": "A hands-on guide to architecting scalable REST APIs. From route design to middleware, authentication, and error handling — everything you need to go from zero to production-ready backend.",
+    "tags": ["nodejs", "api", "backend"],
+    "author": "Dev Sharma",
+    "date": "2025-05-03",
+    "readTime": "10 min"
+  },
+  {
+    "id": 5,
+    "title": "Typography: The Backbone of UI",
+    "description": "Every font choice sends a signal. Great typography creates rhythm, establishes hierarchy, and turns raw content into an experience. A practical guide to type scales, pairing, and web font performance.",
+    "tags": ["typography", "design", "ui"],
+    "author": "Aria Nakamura",
+    "date": "2025-05-10",
+    "readTime": "7 min"
+  },
+  {
+    "id": 6,
+    "title": "React State Management in 2025",
+    "description": "With Zustand, Jotai, and React's own Context API evolving fast, picking the right state solution matters. This breakdown compares approaches across complexity, performance, and developer experience.",
+    "tags": ["react", "state", "frontend"],
+    "author": "Lena Voss",
+    "date": "2025-04-22",
+    "readTime": "9 min"
+  },
+  {
+    "id": 7,
+    "title": "CSS Grid: Beyond the Basics",
+    "description": "Most developers use CSS Grid for simple column layouts and stop there. But subgrid, named areas, and implicit tracks unlock wildly flexible designs. This guide goes deep on the features worth knowing.",
+    "tags": ["css", "frontend", "layout"],
+    "author": "Lena Voss",
+    "date": "2025-03-28",
+    "readTime": "7 min"
+  },
+  {
+    "id": 8,
+    "title": "The Psychology of Loading States",
+    "description": "Users don't hate waiting — they hate uncertainty. Skeleton screens, progress bars, and optimistic UI are tools for managing perception. Learn how loading states can actually build trust.",
+    "tags": ["ux", "design", "performance"],
+    "author": "Marcus Osei",
+    "date": "2025-05-01",
+    "readTime": "5 min"
+  },
+  {
+    "id": 9,
+    "title": "Micro-interactions That Matter",
+    "description": "The difference between a good interface and a great one often lives in the tiny animations nobody notices consciously — but everybody feels. A catalog of micro-interactions that genuinely improve usability.",
+    "tags": ["animation", "ux", "design"],
+    "author": "Marcus Osei",
+    "date": "2025-04-10",
+    "readTime": "6 min"
+  },
+  {
+    "id": 10,
+    "title": "Writing Clean Python Code",
+    "description": "Pythonic code is readable, expressive, and maintainable. From list comprehensions and context managers to dataclasses and type hints — a guide to writing Python that your future self will thank you for.",
+    "tags": ["python", "programming", "clean-code"],
+    "author": "Dev Sharma",
+    "date": "2025-03-05",
+    "readTime": "8 min"
+  },
+  {
+    "id": 11,
+    "title": "Designing for Accessibility First",
+    "description": "Accessibility isn't a checklist — it's a mindset. When you design for the edges, the center improves too. WCAG compliance, color contrast, keyboard navigation, and screen reader support done right.",
+    "tags": ["accessibility", "design", "ux"],
+    "author": "Lena Voss",
+    "date": "2025-05-08",
+    "readTime": "9 min"
+  },
+  {
+    "id": 12,
+    "title": "The Future of Spatial UI",
+    "description": "As mixed reality headsets enter the mainstream, spatial UI design emerges as the next frontier. This piece explores depth, gesture-driven interaction, and what screen-free design actually means.",
+    "tags": ["spatial", "vr", "design"],
+    "author": "Marcus Osei",
+    "date": "2025-05-07",
+    "readTime": "11 min"
+  }
+]

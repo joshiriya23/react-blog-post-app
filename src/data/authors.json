@@ -1,0 +1,42 @@
+{
+  "Aria Nakamura": {
+    "name": "Aria Nakamura",
+    "slug": "aria-nakamura",
+    "role": "Design Lead",
+    "bio": "Aria is a design lead with 10+ years crafting digital experiences for global brands. She believes that great design is invisible — it solves problems so elegantly that users never think about the interface, only the outcome.",
+    "location": "Tokyo, Japan",
+    "avatar": "AN",
+    "color": "#e8c547",
+    "posts": 3
+  },
+  "Dev Sharma": {
+    "name": "Dev Sharma",
+    "slug": "dev-sharma",
+    "role": "Senior Engineer",
+    "bio": "Dev is a full-stack engineer obsessed with developer experience and clean architecture. When he's not writing code, he's writing about it — breaking down complex systems into approachable mental models.",
+    "location": "Bangalore, India",
+    "avatar": "DS",
+    "color": "#5c9eff",
+    "posts": 3
+  },
+  "Lena Voss": {
+    "name": "Lena Voss",
+    "slug": "lena-voss",
+    "role": "Frontend Architect",
+    "bio": "Lena architects frontend systems at scale. Her focus is on performance, accessibility, and building component libraries that teams actually enjoy using. She contributes to open source in her spare time.",
+    "location": "Berlin, Germany",
+    "avatar": "LV",
+    "color": "#a78bfa",
+    "posts": 3
+  },
+  "Marcus Osei": {
+    "name": "Marcus Osei",
+    "slug": "marcus-osei",
+    "role": "UX Researcher",
+    "bio": "Marcus bridges the gap between user psychology and interface design. His research background informs every design decision — from loading states to spatial UI — always asking: what does the human actually feel?",
+    "location": "Accra, Ghana",
+    "avatar": "MO",
+    "color": "#fb923c",
+    "posts": 3
+  }
+}
